@@ -1,0 +1,20 @@
+import { createContext, useContext } from 'react';
+
+// Creamos el contexto
+const ContextoTienda = createContext();
+
+// Componente que provee la información
+export function ProveedorTienda({ children }) {
+  const moneda = 'COP $';
+  return (
+    <ContextoTienda.Provider value={{ moneda }}>
+      {children}
+    </ContextoTienda.Provider>
+  );
+}
+
+// Componente que usa esa información
+export function Encabezado() {
+  const { moneda } = useContext(ContextoTienda);
+  return <span>Precios en {moneda}</span>;
+}
