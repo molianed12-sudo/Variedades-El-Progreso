@@ -1,0 +1,8 @@
+ContextoApp
+   ├── Usuario autenticado
+   ├── Preferencias de la aplicación
+   └── Funciones globales
+
+    ←───┬───────┬───────→
+      │       │       │
+   Encabezado  Inventario  Ventas
