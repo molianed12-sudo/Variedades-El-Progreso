@@ -1,0 +1,23 @@
+import { useReducer } from 'react';
+
+// Función que define cómo cambia el estado
+const carritoReducer = (estado, accion) => {
+  switch (accion.tipo) {
+    case 'agregar':
+      return [...estado, accion.producto];
+    case 'vaciar':
+      return [];
+    default:
+      return estado;
+  }
+};
+
+function Carrito() {
+  const [carrito, dispatch] = useReducer(carritoReducer, []);
+
+  return (
+    <button onClick={() => dispatch({ tipo: 'vaciar' })}>
+      Vaciar carrito
+    </button>
+  );
+}
