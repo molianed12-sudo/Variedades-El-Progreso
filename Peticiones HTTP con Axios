@@ -1,0 +1,22 @@
+import axios from 'axios';
+
+// Configuración base
+const api = axios.create({
+  baseURL: 'https://api-mercadito-la-esquina.com/api',
+});
+
+// Obtener todos los productos
+export const obtenerProductos = async () => {
+  try {
+    const respuesta = await api.get('/productos');
+    return respuesta.data;
+  } catch (error) {
+    console.error('Error al cargar productos:', error);
+    throw error;
+  }
+};
+
+// Crear un producto nuevo
+export const crearProducto = async (datos) => {
+  return await api.post('/productos', datos);
+};
