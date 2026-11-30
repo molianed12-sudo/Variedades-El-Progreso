@@ -1,0 +1,20 @@
+mercadito-app/
+├── public/
+├── src/
+│   ├── componentes/
+│   │   ├── Encabezado.jsx
+│   │   ├── Producto.jsx
+│   │   └── Carrito.jsx
+│   ├── paginas/
+│   │   ├── Inicio.jsx
+│   │   ├── Inventario.jsx
+│   │   ├── Ventas.jsx
+│   │   └── Reportes.jsx
+│   ├── contexto/
+│   │   └── ContextoTienda.jsx
+│   ├── servicios/
+│   │   └── api.js
+│   ├── App.jsx
+│   └── main.jsx
+├── package.json
+└── README.md
