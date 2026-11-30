@@ -1,0 +1,17 @@
+import { useState, useEffect } from 'react';
+import { obtenerProductos } from './servicios/api';
+
+function ListaProductos() {
+  const [productos, setProductos] = useState([]);
+
+  // Se ejecuta automáticamente al cargar el componente
+  useEffect(() => {
+    const cargarDatos = async () => {
+      const datos = await obtenerProductos();
+      setProductos(datos);
+    };
+    cargarDatos();
+  }, []); // El arreglo vacío significa que se ejecuta solo una vez
+
+  return <div>{productos.length} productos cargados</div>;
+}
