@@ -1,0 +1,15 @@
+import { useState } from 'react';
+
+function FormularioProducto() {
+  // Declaramos el estado y su función de actualización
+  const [nombre, setNombre] = useState('');
+
+  return (
+    <input
+      type="text"
+      value={nombre}
+      onChange={(e) => setNombre(e.target.value)}
+      placeholder="Nombre del producto"
+    />
+  );
+}
