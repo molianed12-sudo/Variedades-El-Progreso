@@ -1,0 +1,12 @@
+// Componente que muestra un producto individual
+function Producto({ nombre, precio, stock }) {
+  return (
+    <div className="producto-card">
+      <h3>{nombre}</h3>
+      <p>Precio: ${precio}</p>
+      <p>Disponibles: {stock}</p>
+    </div>
+  );
+}
+
+export default Producto;
